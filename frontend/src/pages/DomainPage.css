@@ -1,0 +1,83 @@
+.domain-container {
+  padding: 40px;
+  background: #fff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.domain-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #ff5e00; /* orange heading */
+  text-align: center;
+}
+
+/* Grid layout */
+.domain-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card styling */
+.domain-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.domain-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.domain-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* Card content */
+.domain-card-content {
+  padding: 15px;
+}
+
+.domain-card-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.domain-card-content p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Button group */
+.domain-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.domain-buttons button {
+  flex: 1;
+  padding: 8px;
+  background: #ff5e00;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.domain-buttons button:hover {
+  background: #e85600;
+}
